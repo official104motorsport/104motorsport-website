@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Gallery | 104 Motorsport</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="gallery-page">
+    <div class="gallery-heading">
+      <p class="gallery-eyebrow">104 MOTORSPORT</p>
+      <h2 id="galleryCategoryTitle">Photo Gallery</h2>
+      <p>Photos brought to you by
+        <a href="https://www.instagram.com/bryce892eracing/"
+           target="_blank" rel="noopener noreferrer">@Bryce892eracing</a>.
+      </p>
+    </div>
+
+    <div class="gallery-photos">
+      <div class="gallery-photos-heading">
+        <a href="index.html#gallery" class="button button-outline">
+          ← BACK TO GALLERY
+        </a>
+      </div>
+
+      <div id="galleryGrid" class="gallery-grid"></div>
+    </div>
+  </main>
+
+  <div class="photo-viewer" id="photoViewer" hidden>
+    <button id="photoClose" class="photo-close" aria-label="Close">×</button>
+    <button id="photoPrev" class="photo-nav photo-prev" aria-label="Previous photo">‹</button>
+    <img id="photoLarge" src="" alt="104 Motorsport photo">
+    <span id="photoCounter">1 / 1</span>
+    <button id="photoNext" class="photo-nav photo-next" aria-label="Next photo">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
